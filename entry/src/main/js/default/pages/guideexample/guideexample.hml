@@ -1,0 +1,9 @@
+<element name="guidepage" src="../guideexample/guidepage.hml"></element>
+<stack class="container">
+    <guidepage @event-type1="childToParentClicked" id="contentView" init-show="false"></guidepage>
+
+    <canvas class="shadowHighLight" id="hilightCanvas"
+            show="{{ canShow }}"
+            on:touchstart.bubble="dissMiss"></canvas>
+
+</stack>

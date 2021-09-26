@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "hello": "您好",
+    "world": "世界",
+    "bt1": "Used in View",
+    "bt2": "Used in AdapterView",
+    "bt3": "Used in RecyclerView",
+    "bt4": "CurtainFlow(recommended )",
+    "title": "Curtain",
+    "bt_circle": "圆形",
+    "tv_diy": "自定义形状",
+    "tv_open_drawer": "打开侧边栏",
+    "tv_name": "Curtain",
+    "tv_intro": "https://github.comsoulqw/Curtain",
+    "tv_camera": "Camera",
+    "tv_image": "Image",
+    "tv_tools": "Tools"
+  }
+}

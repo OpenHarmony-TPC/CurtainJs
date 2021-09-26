@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "hello": "Hello",
+    "world": "World",
+    "bt1": "Used in View",
+    "bt2": "Used in AdapterView",
+    "bt3": "Used in RecyclerView",
+    "bt4": "CurtainFlow(recommended )",
+    "title": "Curtain",
+    "bt_circle": "circle",
+    "tv_diy": "Custom Shapes",
+    "tv_open_drawer": "Open Sidebar",
+    "tv_name": "Curtain",
+    "tv_intro": "https://github.comsoulqw/Curtain",
+    "tv_camera": "Camera",
+    "tv_image": "Image",
+    "tv_tools": "Tools"
+  }
+}

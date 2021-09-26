@@ -1,0 +1,21 @@
+<div class="container">
+    <list else class="todo-wraper" divider="false" indexer="false"
+          scrolleffect="fade"
+          id="giridView"
+          onscroll="dispatchScroll"
+          ontouchstart="dispatchTouch"
+          scrollpage="true" scrollbar="off">
+        <list-item for="{{ gridList }}" class="grid-item" tid="id">
+            <div class="gridContainer" for="{{ (index, value) in $item }}" id="child-{{ $idx }}-{{ index }}"
+                 grab:click="{{ onItemClick($idx, index, value) }}">
+                <div class="gridContentStyle" if="{{ value.isShow }}">
+                    <image class="gridAvatar" src="../../common/images/ic_launcher.png"
+                           id="img-{{ $idx }}-{{ index }}"></image>
+                    <text class="grid-title" id="text-{{ $idx }}-{{ index }}">{{ value.title }}</text>
+                </div>
+                <div style="width : 100%; height : 1px; background-color : gray;" show="{{ value.isShow }}"></div>
+            </div>
+        </list-item>
+    </list>
+
+</div>

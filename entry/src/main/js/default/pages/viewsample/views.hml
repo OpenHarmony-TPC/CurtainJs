@@ -1,0 +1,46 @@
+<stack class="container">
+    <div class="container">
+        <div class="toolBarStyle">
+            <image id="icon" class="drawStyle" src="../../common/images/ic_more.png" on:click.bubble="openDrawer">
+            </image>
+            <text class="titleStyle">{{ $t("strings.title") }}</text>
+        </div>
+        <image class="backgroundImgStyle" id="ivBackground" src="../../common/images/ic_image.webp"></image>
+        <button id="btCircle" type="circle" class="btCircleStyle" value="{{ $t('strings.bt_circle') }}">{{
+            $t('strings.bt_circle') }}</button>
+        <text id="tvDiy" class="tvDiyStyle">{{ $t("strings.tv_diy") }}</text>
+        <text id="tvOpenDrawer" class="tvOpenDrawerStyle" on:click.bubble="openDrawer">{{
+            $t("strings.tv_open_drawer") }}
+        </text>
+    </div>
+    <div id="drawer" class="drawerStyle" show="{{ isDrawerShow }}" style="margin-left : {{ autoWidth }}%;"
+         on:click.bubble="hideDrawer">
+        <div class="drawerLeftStyle" id="drawerLeftStyle">
+            <div class="drawerHeadStyle">
+                <image class="avatatStyle" src="../../common/images/ic_launcher.png">
+                </image>
+                <text id="tvName" class="tvNameStyle">{{ $t("strings.tv_name") }}</text>
+                <text id="tvInfo" class="tvInfoStyle">{{ $t("strings.tv_intro") }}</text>
+            </div>
+            <div class="drawerContentStyle">
+
+                <div id="cameraStyle" class="cameraStyle">
+                    <image class="cameraIvStyle" src="../../common/images/ic_camera.png"></image>
+                    <text id="tvCamera" class="tvCameraStyle">{{ $t("strings.tv_camera") }}</text>
+                </div>
+                <div id="pictureStyle" class="cameraStyle">
+                    <image class="cameraIvStyle" src="../../common/images/ic_picture.png"></image>
+                    <text id="tvPicture" class="tvCameraStyle">{{ $t("strings.tv_image") }}</text>
+                </div>
+
+                <div id="toolStyle" class="cameraStyle">
+                    <image class="cameraIvStyle" src="../../common/images/ic_tools.png"></image>
+                    <text id="tvTool" class="tvCameraStyle">{{ $t("strings.tv_tools") }}</text>
+                </div>
+
+            </div>
+        </div>
+        <div class="drawerRightStyle"></div>
+    </div>
+
+</stack>

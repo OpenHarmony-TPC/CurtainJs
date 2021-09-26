@@ -1,0 +1,7 @@
+<div class="container">
+    <button class="btStyle" on:click.bubble="jumpView"> {{ $t('strings.bt1') }}</button>
+    <button class="btStyle" on:click.bubble="jumpAdapterView"> {{ $t('strings.bt2') }}</button>
+    <button class="btStyle" on:click.bubble="jumpRecyclerView"> {{ $t('strings.bt3') }}</button>
+    <button class="btStyle" on:click.bubble="jumpCurtainFlow"> {{ $t('strings.bt4') }}</button>
+
+</div>

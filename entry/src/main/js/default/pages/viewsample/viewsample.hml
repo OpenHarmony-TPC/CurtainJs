@@ -1,0 +1,9 @@
+<element name="views" src="../viewsample/views.hml"></element>
+<stack class="container" >
+    <views @event-type1="childToParentClicked" id="contentView" init-show="false"></views>
+
+    <canvas class="shadowHighLight" id="hilightCanvas"
+            show="{{ canShow }}"
+            on:touchstart.bubble="dissMiss"></canvas>
+
+</stack>

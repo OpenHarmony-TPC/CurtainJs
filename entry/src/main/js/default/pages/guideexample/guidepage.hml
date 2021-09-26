@@ -1,0 +1,14 @@
+<stack class="container">
+    <div class="container">
+        <div class="toolBarStyle">
+          <!--  <image id="icon" class="drawStyle" src="../../common/images/ic_more.png" on:click.bubble="openDrawer">
+            </image>-->
+            <text class="titleStyle">{{ $t("strings.title") }}</text>
+        </div>
+        <image class="backgroundImgStyle" id="ivBackground" src="../../common/images/ic_image.webp"></image>
+        <button id="btCircle" type="circle" class="btCircleStyle" value="{{ $t('strings.bt_circle') }}">{{
+            $t('strings.bt_circle') }}</button>
+        <text id="tvDiy" class="tvDiyStyle">{{ $t("strings.tv_diy") }}</text>
+    </div>
+
+</stack>

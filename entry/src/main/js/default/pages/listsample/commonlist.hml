@@ -1,0 +1,18 @@
+<div class="container">
+    <list class="todo-wraper" divider="false" indexer="false" scrolleffect="fade"
+          onscroll="dispatchScroll"
+          ontouchstart="dispatchTouch"
+          id="listView"
+          scrollpage="true" scrollbar="off">
+        <list-item for="{{ (index, value) in todolist }}" class="todo-item" id="item-{{ index }}"
+                   grab:click="{{ onItemClick(index, value) }}">
+            <div class="itemContentStyle">
+                <image class="avatarStyle" src="../../common/images/ic_launcher.png" id="img-{{ index }}"></image>
+                <text class="todo-title" id="text-{{ index }}">{{ value }}</text>
+            </div>
+            <div style="width : 100%; height : 1px; background-color : gray; margin-top : 8px;"></div>
+        </list-item>
+    </list>
+
+
+</div>

@@ -1,0 +1,25 @@
+<element name="commonlist" src="../listsample/commonlist.hml"></element>
+<element name="commongrid" src="../listsample/commongrid.hml"></element>
+<stack class="container">
+
+    <div class="container">
+        <div class="buttenContainerStyle">
+            <button class="btListStyle" value="ListView" on:click.bubble="changeTolist"></button>
+            <button class="btListStyle" value="GridView" on:click.bubble="changeToGrid"></button>
+        </div>
+
+        <div class="listDiv" if="{{ isShowList }}">
+            <commonlist @event-type1="childToParentClicked" id="listContentView"></commonlist>
+        </div>
+
+        <div else class="gridDiv">
+            <commongrid @event-type1="childToParentClicked" id="gridContentView"></commongrid>
+        </div>
+    </div>
+
+
+    <canvas class="shadowHighLight" id="hilightCanvas"
+            show="{{ canShow }}"
+            on:touchstart.bubble="dissMiss"></canvas>
+
+</stack>

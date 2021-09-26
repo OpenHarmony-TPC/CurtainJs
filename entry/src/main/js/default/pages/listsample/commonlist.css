@@ -1,0 +1,51 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.todo-wraper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-item {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+}
+
+
+.itemContentStyle {
+    width: 100%;
+    height: 100px;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+}
+
+.avatarStyle {
+    width: 80px;
+    height: 80px;
+    margin-left: 10px;
+    object-fit: cover;
+}
+
+.todo-title {
+    height: 16px;
+    text-align: center;
+    color: gray;
+    font-size: 14fp;
+    margin-left: 10px;
+}
+
+
+

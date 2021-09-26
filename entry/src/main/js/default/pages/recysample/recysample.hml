@@ -1,0 +1,12 @@
+<element name="recyviews" src="../recysample/recyviews.hml"></element>
+
+<stack class="container">
+
+    <recyviews @event-type1="childToParentClicked" id="recyContentView"></recyviews>
+
+
+    <canvas class="shadowHighLight" id="hilightCanvas"
+            show="{{ canShow }}"
+            on:touchstart.bubble="dissMiss"></canvas>
+
+</stack>
